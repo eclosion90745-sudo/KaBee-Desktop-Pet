@@ -1,0 +1,26 @@
+/.venv/
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/update.json
+/kabee_save.json
+/kabee_save.tmp
+/pet_settings.json
+/updates/
+*.spec.bak
+*.log
+
+# Local configuration, credentials, and editor state
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+/.idea/
+/.vscode/
+/.pytest_cache/
